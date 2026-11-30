@@ -7,3 +7,11 @@ langgraph
 langsmith
 Ipython
 langchain_tavily
+langchain-mcp-adapters
+mcp
+pypdf
+pymupdf
+sentence-transformers
+chromadb
+pageindex
+deepagents
